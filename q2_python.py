@@ -4,8 +4,7 @@
 # Task 1:
 # Declare an empty list called inventory to store item names as strings.
 
-# Add your code here
-
+inventory = []
 
 # Task 2:
 # Write a function called addItem(itemName) that adds the given item to the
@@ -13,7 +12,10 @@
 # Example message: "Mouse is already in inventory."
 
 def addItem(itemName):
-    # Add your code here
+    if itemName in inventory:
+        print(f"{itemName} is already in inventory.")
+    else:
+        inventory.append(itemName)
     pass
 
 
@@ -22,7 +24,10 @@ def addItem(itemName):
 # If the inventory is empty, print: "Inventory is empty."
 
 def listInventory():
-    # Add your code here
+    if not inventory:
+        print("Inventory is empty.")
+    else:
+        print(f"Inventory: {inventory}")
     pass
 
 

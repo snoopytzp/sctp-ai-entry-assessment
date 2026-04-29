@@ -13,7 +13,12 @@
 #   - Round the result to 2 decimal places before returning
 
 def convertTemp(value, unit):
-    # Add your code here
+    if unit == "C":
+        return round((value * 9/5) + 32, 2)
+    elif unit == "F":
+        return round((value - 32) * 5/9, 2)
+    else:
+        return -1
     pass
 
 
@@ -22,6 +27,10 @@ def convertTemp(value, unit):
 #   convertTemp(100, "C")     → Expected: 212.0
 #   convertTemp(32, "F")      → Expected: 0.0
 #   convertTemp(37, "C")      → Expected: 98.6
-#   convertTemp("invalid","X")→ Expected: -1
+#   convertTemp("invalid","X")→ Expected: -1py
 
-# Add your code here
+if __name__ == "__main__":
+    print(convertTemp(100, "C"))
+    print(convertTemp(32, "F"))
+    print(convertTemp(37, "C"))
+    print(convertTemp("invalid","X"))
